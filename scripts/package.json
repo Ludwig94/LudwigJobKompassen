@@ -1,0 +1,7 @@
+{
+  "name": "ludwig-jobhub-browser-assist",
+  "private": true,
+  "type": "module",
+  "scripts": { "assist": "node assist-application.mjs" },
+  "dependencies": { "playwright": "1.57.0" }
+}
